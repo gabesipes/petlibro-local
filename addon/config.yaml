@@ -11,8 +11,9 @@ startup: application
 boot: auto
 ingress: true
 ingress_port: 8765
-panel_icon: mdi:cat
+panel_icon: mdi:dog-side
 panel_title: Petlibro Local
+panel_admin: false
 homeassistant_api: true
 hassio_api: true
 hassio_role: admin
